@@ -1,6 +1,5 @@
 
 import yaml
-from pathlib import Path
 from torchvision.datasets import CIFAR10
 from torch.utils.data import DataLoader
 
