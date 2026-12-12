@@ -1,0 +1,21 @@
+project:
+  name: CalibraGuard
+  version: 0.1.0
+
+model:
+  architecture: resnet18
+  num_classes: 10
+  pretrained: false
+
+dataset:
+  name: cifar10
+  batch_size: 64
+  num_workers: 2
+
+monitoring:
+  window_size: 500
+  confidence_threshold: 0.90
+
+runtime:
+  device: auto
+  random_seed: 42
