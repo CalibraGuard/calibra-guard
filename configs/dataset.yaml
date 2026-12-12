@@ -1,0 +1,18 @@
+dataset:
+  name: CIFAR10
+  root: data/raw
+  download: true
+
+  batch_size: 64
+  num_workers: 2
+  pin_memory: true
+
+  train:
+    shuffle: true
+
+  test:
+    shuffle: false
+
+  normalization:
+    mean: [0.4914, 0.4822, 0.4465]
+    std: [0.2470, 0.2435, 0.2616]
