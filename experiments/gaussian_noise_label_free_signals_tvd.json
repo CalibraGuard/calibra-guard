@@ -1,0 +1,146 @@
+{
+    "experiment_id": "LF-005",
+    "experiment_name": "gaussian_noise_label_free_signals_with_tvd",
+    "dataset": "CIFAR-10-C",
+    "model": "ResNet-18",
+    "checkpoint_epoch": 29,
+    "reference_profile": "clean_test_reference_profile.json",
+    "corruption": "gaussian_noise",
+    "results": [
+        {
+            "corruption": "gaussian_noise",
+            "severity": 1,
+            "num_samples": 10000,
+            "signals": {
+                "mean_confidence": 0.8596435785293579,
+                "mean_entropy": 0.39319512248039246,
+                "normalized_entropy": 0.17076246440410614,
+                "predicted_class_distribution": [
+                    0.05700000002980232,
+                    0.08470000326633453,
+                    0.18870000541210175,
+                    0.11580000072717667,
+                    0.11509999632835388,
+                    0.05730000138282776,
+                    0.14069999754428864,
+                    0.0632999986410141,
+                    0.09520000219345093,
+                    0.08219999819993973
+                ]
+            },
+            "reference_differences": {
+                "mean_confidence_change": -0.08396250009536743,
+                "mean_entropy_change": 0.2312648892402649,
+                "total_variation_distance": 0.1504999976605177
+            }
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 2,
+            "num_samples": 10000,
+            "signals": {
+                "mean_confidence": 0.8070229291915894,
+                "mean_entropy": 0.530927836894989,
+                "normalized_entropy": 0.23057903349399567,
+                "predicted_class_distribution": [
+                    0.03590000048279762,
+                    0.060600001364946365,
+                    0.25690001249313354,
+                    0.10260000079870224,
+                    0.10849999636411667,
+                    0.03400000184774399,
+                    0.23960000276565552,
+                    0.03929999843239784,
+                    0.06700000166893005,
+                    0.05559999868273735
+                ]
+            },
+            "reference_differences": {
+                "mean_confidence_change": -0.136583149433136,
+                "mean_entropy_change": 0.36899760365486145,
+                "total_variation_distance": 0.2988000065088272
+            }
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 3,
+            "num_samples": 10000,
+            "signals": {
+                "mean_confidence": 0.7792406678199768,
+                "mean_entropy": 0.5978201031684875,
+                "normalized_entropy": 0.2596299648284912,
+                "predicted_class_distribution": [
+                    0.0210999995470047,
+                    0.03460000082850456,
+                    0.30570000410079956,
+                    0.07410000264644623,
+                    0.09160000085830688,
+                    0.01549999974668026,
+                    0.3637000024318695,
+                    0.024800000712275505,
+                    0.03869999945163727,
+                    0.03020000085234642
+                ]
+            },
+            "reference_differences": {
+                "mean_confidence_change": -0.16436541080474854,
+                "mean_entropy_change": 0.43588986992836,
+                "total_variation_distance": 0.46670000441372395
+            }
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 4,
+            "num_samples": 10000,
+            "signals": {
+                "mean_confidence": 0.7767651081085205,
+                "mean_entropy": 0.603563666343689,
+                "normalized_entropy": 0.26212435960769653,
+                "predicted_class_distribution": [
+                    0.01549999974668026,
+                    0.026000000536441803,
+                    0.31209999322891235,
+                    0.06769999861717224,
+                    0.08349999785423279,
+                    0.010400000028312206,
+                    0.41749998927116394,
+                    0.018400000408291817,
+                    0.028200000524520874,
+                    0.02070000022649765
+                ]
+            },
+            "reference_differences": {
+                "mean_confidence_change": -0.16684097051620483,
+                "mean_entropy_change": 0.4416334331035614,
+                "total_variation_distance": 0.5268999957479537
+            }
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 5,
+            "num_samples": 10000,
+            "signals": {
+                "mean_confidence": 0.7742117047309875,
+                "mean_entropy": 0.6068276762962341,
+                "normalized_entropy": 0.26354190707206726,
+                "predicted_class_distribution": [
+                    0.011699999682605267,
+                    0.019300000742077827,
+                    0.31679999828338623,
+                    0.05420000106096268,
+                    0.07280000299215317,
+                    0.00839999970048666,
+                    0.4717999994754791,
+                    0.011800000444054604,
+                    0.019700000062584877,
+                    0.013500000350177288
+                ]
+            },
+            "reference_differences": {
+                "mean_confidence_change": -0.1693943738937378,
+                "mean_entropy_change": 0.44489744305610657,
+                "total_variation_distance": 0.5858999998308718
+            }
+        }
+    ]
+}

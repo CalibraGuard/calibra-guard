@@ -1,0 +1,39 @@
+{
+    "experiment_id": "LF-002",
+    "experiment_name": "clean_reference_profile",
+    "dataset": "CIFAR-10",
+    "split": "validation",
+    "num_samples": 5000,
+    "num_classes": 10,
+    "classes": [
+        "airplane",
+        "automobile",
+        "bird",
+        "cat",
+        "deer",
+        "dog",
+        "frog",
+        "horse",
+        "ship",
+        "truck"
+    ],
+    "model": "ResNet-18",
+    "checkpoint_epoch": 29,
+    "signals": {
+        "mean_confidence": 0.947471022605896,
+        "mean_entropy": 0.15045660734176636,
+        "normalized_entropy": 0.06534247100353241,
+        "predicted_class_distribution": [
+            0.10740000009536743,
+            0.09719999879598618,
+            0.10019999742507935,
+            0.09939999878406525,
+            0.09939999878406525,
+            0.094200000166893,
+            0.10100000351667404,
+            0.10339999943971634,
+            0.10019999742507935,
+            0.09759999811649323
+        ]
+    }
+}
