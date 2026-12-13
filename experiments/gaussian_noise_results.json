@@ -1,0 +1,45 @@
+
+{
+    "experiment": "gaussian_noise_severity_analysis",
+    "model": "ResNet-18",
+    "dataset": "CIFAR-10-C",
+    "checkpoint_epoch": 29,
+    "corruption": "gaussian_noise",
+    "results": [
+        {
+            "severity": 1,
+            "accuracy": 73.72,
+            "ece": 0.1227,
+            "nll": 0.9554,
+            "brier_score": 0.3926
+        },
+        {
+            "severity": 2,
+            "accuracy": 56.41,
+            "ece": 0.2429,
+            "nll": 1.7616,
+            "brier_score": 0.6544
+        },
+        {
+            "severity": 3,
+            "accuracy": 40.99,
+            "ece": 0.3693,
+            "nll": 2.7178,
+            "brier_score": 0.9105
+        },
+        {
+            "severity": 4,
+            "accuracy": 35.09,
+            "ece": 0.4259,
+            "nll": 3.1575,
+            "brier_score": 1.0146
+        },
+        {
+            "severity": 5,
+            "accuracy": 29.99,
+            "ece": 0.4743,
+            "nll": 3.5909,
+            "brier_score": 1.1045
+        }
+    ]
+}

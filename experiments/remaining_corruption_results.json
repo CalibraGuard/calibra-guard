@@ -1,0 +1,173 @@
+{
+    "experiment": "cifar10_c_remaining_corruptions",
+    "model": "ResNet-18",
+    "checkpoint_epoch": 29,
+    "corruptions": [
+        "motion_blur",
+        "fog",
+        "brightness",
+        "contrast"
+    ],
+    "results": [
+        {
+            "corruption": "motion_blur",
+            "severity": 1,
+            "accuracy": 84.11999940872192,
+            "ece": 0.06199433654546738,
+            "nll": 0.5160458087921143,
+            "brier": 0.23726379871368408
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 2,
+            "accuracy": 74.52999949455261,
+            "ece": 0.11535519361495972,
+            "nll": 0.8950380086898804,
+            "brier": 0.37872758507728577
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 3,
+            "accuracy": 65.6000018119812,
+            "ece": 0.17191478610038757,
+            "nll": 1.298540472984314,
+            "brier": 0.5170652270317078
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 4,
+            "accuracy": 66.04999899864197,
+            "ece": 0.16649967432022095,
+            "nll": 1.2865926027297974,
+            "brier": 0.5131022930145264
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 5,
+            "accuracy": 57.30999708175659,
+            "ece": 0.22426089644432068,
+            "nll": 1.650512456893921,
+            "brier": 0.6358410120010376
+        },
+        {
+            "corruption": "fog",
+            "severity": 1,
+            "accuracy": 91.43999814987183,
+            "ece": 0.025893107056617737,
+            "nll": 0.26304757595062256,
+            "brier": 0.1266908347606659
+        },
+        {
+            "corruption": "fog",
+            "severity": 2,
+            "accuracy": 89.42999839782715,
+            "ece": 0.038020629435777664,
+            "nll": 0.32989656925201416,
+            "brier": 0.15842750668525696
+        },
+        {
+            "corruption": "fog",
+            "severity": 3,
+            "accuracy": 86.2999975681305,
+            "ece": 0.05442493408918381,
+            "nll": 0.4350525438785553,
+            "brier": 0.20459109544754028
+        },
+        {
+            "corruption": "fog",
+            "severity": 4,
+            "accuracy": 80.94000220298767,
+            "ece": 0.0882774218916893,
+            "nll": 0.6317384243011475,
+            "brier": 0.28526708483695984
+        },
+        {
+            "corruption": "fog",
+            "severity": 5,
+            "accuracy": 58.480000495910645,
+            "ece": 0.24510987102985382,
+            "nll": 1.6674587726593018,
+            "brier": 0.6354024410247803
+        },
+        {
+            "corruption": "brightness",
+            "severity": 1,
+            "accuracy": 91.68999791145325,
+            "ece": 0.0259935911744833,
+            "nll": 0.2537015676498413,
+            "brier": 0.1232377290725708
+        },
+        {
+            "corruption": "brightness",
+            "severity": 2,
+            "accuracy": 91.21999740600586,
+            "ece": 0.027615761384367943,
+            "nll": 0.26948755979537964,
+            "brier": 0.1306702047586441
+        },
+        {
+            "corruption": "brightness",
+            "severity": 3,
+            "accuracy": 90.35000205039978,
+            "ece": 0.03219131380319595,
+            "nll": 0.29767000675201416,
+            "brier": 0.1439751833677292
+        },
+        {
+            "corruption": "brightness",
+            "severity": 4,
+            "accuracy": 89.2300009727478,
+            "ece": 0.0388077087700367,
+            "nll": 0.3327990472316742,
+            "brier": 0.1592109054327011
+        },
+        {
+            "corruption": "brightness",
+            "severity": 5,
+            "accuracy": 86.71000003814697,
+            "ece": 0.05004897713661194,
+            "nll": 0.43225976824760437,
+            "brier": 0.20127861201763153
+        },
+        {
+            "corruption": "contrast",
+            "severity": 1,
+            "accuracy": 90.829998254776,
+            "ece": 0.029823556542396545,
+            "nll": 0.28158846497535706,
+            "brier": 0.13619786500930786
+        },
+        {
+            "corruption": "contrast",
+            "severity": 2,
+            "accuracy": 85.43999791145325,
+            "ece": 0.05969131737947464,
+            "nll": 0.4669053852558136,
+            "brier": 0.21771958470344543
+        },
+        {
+            "corruption": "contrast",
+            "severity": 3,
+            "accuracy": 79.50000166893005,
+            "ece": 0.09155232459306717,
+            "nll": 0.6760980486869812,
+            "brier": 0.3062664568424225
+        },
+        {
+            "corruption": "contrast",
+            "severity": 4,
+            "accuracy": 67.04999804496765,
+            "ece": 0.16694122552871704,
+            "nll": 1.1625351905822754,
+            "brier": 0.491897314786911
+        },
+        {
+            "corruption": "contrast",
+            "severity": 5,
+            "accuracy": 30.86000084877014,
+            "ece": 0.3973884582519531,
+            "nll": 3.201997756958008,
+            "brier": 1.0122686624526978
+        }
+    ]
+}

@@ -10,6 +10,9 @@ venv/
 # Data
 data/raw/
 data/processed/
+data/CIFAR-10-C/
+data/cifar10_c/
+data/CIFAR-10-C.tar
 
 # Model checkpoints
 *.pt
@@ -24,3 +27,4 @@ data/processed/
 
 # IDE
 .vscode/
+
