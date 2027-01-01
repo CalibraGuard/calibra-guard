@@ -33,3 +33,8 @@ data/CIFAR-10-C.tar
 data/*.db
 data/*.sqlite
 data/*.sqlite3
+# Generated API integration-test images
+data/api_test_images/
+
+# Keep Markdown files out of GitHub
+*.md

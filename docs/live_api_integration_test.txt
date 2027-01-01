@@ -1,0 +1,161 @@
+# Live API End-to-End Integration Test
+
+## Test identification
+
+- Project: CalibraGuard
+- Test date: 2027-01-01
+- Test type: Local live API integration test
+- API host: `127.0.0.1:8000`
+- Input dataset: CIFAR-10 test split
+- Input samples: 100
+- Image format: JPEG
+- Image dimensions: 32 x 32
+- Image colour mode: RGB
+- Ground-truth labels: Not submitted to the API
+
+## Objective
+
+Verify the operational path from authenticated image submission through
+background inference, prediction-signal extraction, sequential monitoring,
+SQLite persistence, and graceful session shutdown.
+
+This test evaluates pipeline execution. It is not a statistical evaluation
+of drift-detection performance or calibration guarantees.
+
+## Test configuration
+
+- API endpoint for session creation: `POST /stream/start`
+- API endpoint for image submission: `POST /stream/images`
+- API endpoint for status: `GET /stream/status`
+- API endpoint for shutdown: `POST /stream/stop`
+- Multipart upload field: `file`
+- Monitoring window size: 100 samples
+- Database: `data/calibraguard_live_test.db`
+
+The test database was isolated from the existing default database.
+
+## Execution results
+
+### Session startup
+
+- Result: Successful
+- Initial session status: `running`
+- Background worker: Alive
+- Initial queue size: 0
+
+### Image preparation and submission
+
+The first 100 images from the CIFAR-10 test batch were extracted as
+32 x 32 RGB JPEG files.
+
+- Images extracted: 100
+- Images uploaded successfully: 100
+- Failed uploads: 0
+
+Only image data was submitted. Ground-truth labels were not sent to the API.
+
+### Monitoring execution
+
+The worker consumed the submitted images and persisted one complete window.
+
+| Metric | Observed value |
+|---|---:|
+| Window index | 0 |
+| Sample count | 100 |
+| Mean confidence | 0.9421190619468689 |
+| Normalized entropy | 0.07496620714664459 |
+| TVD | 0.14320000417232512 |
+| Confidence deviation | 0.01382318579481893 |
+| Entropy deviation | 0.1908707506299992 |
+| TVD deviation | 0.7603352311613906 |
+| Combined score | 0.7603352311613906 |
+| Uniform random value | 0.11133129092540955 |
+| Greater count | 8 |
+| Equal count | 0 |
+| Denominator | 26 |
+| p-value | 0.3119742804202081 |
+| Evidence factor | 0.8951804902104322 |
+| Martingale | 0.8951804902104322 |
+| Alarm threshold | 20.0 |
+| Alarm | 0 |
+
+No alert was generated for this window.
+
+### Session shutdown
+
+The stop endpoint returned `completed`, with zero discarded samples.
+
+Final session record:
+
+- Session ID: `b9a17b20-5f26-45ac-92ed-fe68d913ba60`
+- Started at: `2027-01-01 16:03:01`
+- Completed at: `2027-01-01 16:07:54`
+- Final status: `completed`
+
+## Final database verification
+
+The isolated SQLite database was inspected in read-only mode.
+
+| Verification | Result |
+|---|---:|
+| Monitoring sessions for this test | 1 |
+| Monitoring windows for this session | 1 |
+| Total persisted samples | 100 |
+| Alarm count | 0 |
+| Alert records | 0 |
+| Discarded samples at shutdown | 0 |
+
+The session record was marked completed and had a populated completion timestamp.
+
+## Integration components exercised
+
+1. API token authentication.
+2. Monitoring session creation.
+3. Background streaming worker startup.
+4. Image validation and multipart upload.
+5. Bounded image queue consumption.
+6. Model inference.
+7. Prediction-signal extraction.
+8. Complete monitoring-window construction.
+9. Sequential monitoring execution.
+10. Monitoring-window persistence in SQLite.
+11. Graceful session shutdown.
+
+## Interpretation
+
+The observed execution verifies that 100 uploaded images passed through
+the live API and background monitoring pipeline, producing one complete
+100-sample monitoring window that was persisted in SQLite.
+
+The session subsequently completed successfully, with zero discarded
+samples.
+
+The absence of an alarm is the observed result for this particular
+100-image input window. It does not establish that the system detects
+all harmful shifts or that the theoretical monitoring guarantee holds
+for arbitrary production streams.
+
+## Scope and limitations
+
+- This was a local integration test, not a production deployment.
+- Only one session and one complete monitoring window were exercised.
+- The input was a finite CIFAR-10 test sample, not a live external stream.
+- No ground-truth labels were provided to the production monitoring path.
+- The test does not independently establish calibration error or
+  classification correctness.
+- Queue overload, malformed uploads, multiple sessions, partial-window
+  shutdown, and recovery from process/database failures require separate
+  tests.
+- One non-alarm observation is not evidence of overall detector sensitivity
+  or false-alarm control.
+
+## Conclusion
+
+The first live API end-to-end integration test completed successfully.
+
+The authenticated ingestion, background inference, signal extraction,
+sequential monitoring, SQLite persistence, and graceful shutdown paths
+were exercised with 100 CIFAR-10 test images.
+
+This report records the observed operational results and should be
+distinguished from the separate LF-007 statistical evaluation.
