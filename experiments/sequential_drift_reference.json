@@ -1,0 +1,825 @@
+{
+    "experiment_id": "LF-007",
+    "experiment_name": "sequential_drift_reference_score_construction",
+    "stage": "score_fitting",
+    "dataset": "CIFAR-10",
+    "partition": "score_fitting",
+    "num_samples": 2500,
+    "num_windows": 25,
+    "window_size": 100,
+    "model": "CIFAR-10 ResNet-18",
+    "checkpoint": "checkpoints\\best_resnet18.pth",
+    "checkpoint_epoch": 29,
+    "checkpoint_sha256": "08645b24115b5d196824ff9b1939a024cef4614f8ffad950c36f2512d5d8caf7",
+    "device": "cuda",
+    "labels_used_for_monitoring": false,
+    "method": {
+        "pooled_distribution": "Predicted-class distribution across all score-fitting samples",
+        "tvd_definition": "0.5 * sum(abs(window_distribution - pooled_distribution))",
+        "robust_scale": "1.4826 * MAD",
+        "scale_floor": 1e-06,
+        "scale_floor_policy": "Use scale_floor when raw robust scale is smaller.",
+        "combined_score": "Maximum of confidence, entropy and TVD directional deviations."
+    },
+    "pooled_predicted_class_distribution": [
+        0.1004,
+        0.1056,
+        0.0996,
+        0.1064,
+        0.1076,
+        0.0852,
+        0.1036,
+        0.1008,
+        0.094,
+        0.0968
+    ],
+    "reference_statistics": {
+        "mean_confidence": {
+            "median": 0.9423191547393799,
+            "mad": 0.009763360023498535,
+            "raw_robust_scale": 0.014475157570838927,
+            "robust_scale": 0.014475157570838927,
+            "scale_floor": 1e-06,
+            "scale_floor_applied": false
+        },
+        "normalized_entropy": {
+            "median": 0.07183646410703659,
+            "mad": 0.011059749871492386,
+            "raw_robust_scale": 0.01639718515947461,
+            "robust_scale": 0.01639718515947461,
+            "scale_floor": 1e-06,
+            "scale_floor_applied": false
+        },
+        "tvd": {
+            "median": 0.11840000089406967,
+            "mad": 0.021999997317790967,
+            "raw_robust_scale": 0.03261719602335689,
+            "robust_scale": 0.03261719602335689,
+            "scale_floor": 1e-06,
+            "scale_floor_applied": false
+        }
+    },
+    "window_signals": [
+        {
+            "window_id": 0,
+            "num_samples": 100,
+            "mean_confidence": 0.95122891664505,
+            "mean_entropy": 0.14043724536895752,
+            "normalized_entropy": 0.06099111959338188,
+            "predicted_class_distribution": [
+                0.07000000029802322,
+                0.11999999731779099,
+                0.12999999523162842,
+                0.09000000357627869,
+                0.12999999523162842,
+                0.07999999821186066,
+                0.07000000029802322,
+                0.10000000149011612,
+                0.10999999940395355,
+                0.10000000149011612
+            ],
+            "tvd": 0.0863999924004078
+        },
+        {
+            "window_id": 1,
+            "num_samples": 100,
+            "mean_confidence": 0.9379462599754333,
+            "mean_entropy": 0.17683084309101105,
+            "normalized_entropy": 0.07679665833711624,
+            "predicted_class_distribution": [
+                0.12999999523162842,
+                0.11999999731779099,
+                0.07999999821186066,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.09000000357627869,
+                0.07999999821186066,
+                0.09000000357627869,
+                0.10000000149011612,
+                0.10000000149011612
+            ],
+            "tvd": 0.08039999806284903
+        },
+        {
+            "window_id": 2,
+            "num_samples": 100,
+            "mean_confidence": 0.9541953206062317,
+            "mean_entropy": 0.13875806331634521,
+            "normalized_entropy": 0.060261860489845276,
+            "predicted_class_distribution": [
+                0.05000000074505806,
+                0.10999999940395355,
+                0.18000000715255737,
+                0.12999999523162842,
+                0.09000000357627869,
+                0.09000000357627869,
+                0.05999999865889549,
+                0.09000000357627869,
+                0.10000000149011612,
+                0.10000000149011612
+            ],
+            "tvd": 0.12240000089406969
+        },
+        {
+            "window_id": 3,
+            "num_samples": 100,
+            "mean_confidence": 0.9537912607192993,
+            "mean_entropy": 0.1424040049314499,
+            "normalized_entropy": 0.06184527277946472,
+            "predicted_class_distribution": [
+                0.05999999865889549,
+                0.10999999940395355,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.09000000357627869,
+                0.1599999964237213,
+                0.10000000149011612,
+                0.14000000059604645,
+                0.05999999865889549,
+                0.07000000029802322
+            ],
+            "tvd": 0.14199999538064004
+        },
+        {
+            "window_id": 4,
+            "num_samples": 100,
+            "mean_confidence": 0.9454271197319031,
+            "mean_entropy": 0.16540957987308502,
+            "normalized_entropy": 0.07183646410703659,
+            "predicted_class_distribution": [
+                0.07999999821186066,
+                0.07000000029802322,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.12999999523162842,
+                0.07999999821186066,
+                0.11999999731779099,
+                0.09000000357627869,
+                0.11999999731779099,
+                0.10000000149011612
+            ],
+            "tvd": 0.09159999403953553
+        },
+        {
+            "window_id": 5,
+            "num_samples": 100,
+            "mean_confidence": 0.9271169304847717,
+            "mean_entropy": 0.19770853221416473,
+            "normalized_entropy": 0.08586372435092926,
+            "predicted_class_distribution": [
+                0.14000000059604645,
+                0.10999999940395355,
+                0.10000000149011612,
+                0.10999999940395355,
+                0.11999999731779099,
+                0.15000000596046448,
+                0.09000000357627869,
+                0.009999999776482582,
+                0.10999999940395355,
+                0.05999999865889549
+            ],
+            "tvd": 0.14120000078231096
+        },
+        {
+            "window_id": 6,
+            "num_samples": 100,
+            "mean_confidence": 0.9303689002990723,
+            "mean_entropy": 0.19608891010284424,
+            "normalized_entropy": 0.08516032993793488,
+            "predicted_class_distribution": [
+                0.05000000074505806,
+                0.12999999523162842,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.10000000149011612,
+                0.05000000074505806,
+                0.12999999523162842,
+                0.14000000059604645,
+                0.12999999523162842,
+                0.05999999865889549
+            ],
+            "tvd": 0.14959999083578585
+        },
+        {
+            "window_id": 7,
+            "num_samples": 100,
+            "mean_confidence": 0.9391382336616516,
+            "mean_entropy": 0.1614736020565033,
+            "normalized_entropy": 0.07012709230184555,
+            "predicted_class_distribution": [
+                0.14000000059604645,
+                0.09000000357627869,
+                0.05000000074505806,
+                0.07000000029802322,
+                0.10999999940395355,
+                0.07999999821186066,
+                0.15000000596046448,
+                0.10000000149011612,
+                0.12999999523162842,
+                0.07999999821186066
+            ],
+            "tvd": 0.12439999932944773
+        },
+        {
+            "window_id": 8,
+            "num_samples": 100,
+            "mean_confidence": 0.9601060748100281,
+            "mean_entropy": 0.12692011892795563,
+            "normalized_entropy": 0.05512070655822754,
+            "predicted_class_distribution": [
+                0.11999999731779099,
+                0.07999999821186066,
+                0.15000000596046448,
+                0.09000000357627869,
+                0.09000000357627869,
+                0.05000000074505806,
+                0.1899999976158142,
+                0.10000000149011612,
+                0.05999999865889549,
+                0.07000000029802322
+            ],
+            "tvd": 0.15639999716877936
+        },
+        {
+            "window_id": 9,
+            "num_samples": 100,
+            "mean_confidence": 0.9403077960014343,
+            "mean_entropy": 0.17221714556217194,
+            "normalized_entropy": 0.07479295134544373,
+            "predicted_class_distribution": [
+                0.09000000357627869,
+                0.07000000029802322,
+                0.09000000357627869,
+                0.15000000596046448,
+                0.10000000149011612,
+                0.029999999329447746,
+                0.11999999731779099,
+                0.14000000059604645,
+                0.09000000357627869,
+                0.11999999731779099
+            ],
+            "tvd": 0.12239999467283488
+        },
+        {
+            "window_id": 10,
+            "num_samples": 100,
+            "mean_confidence": 0.9311363101005554,
+            "mean_entropy": 0.19485250115394592,
+            "normalized_entropy": 0.08462336659431458,
+            "predicted_class_distribution": [
+                0.10000000149011612,
+                0.09000000357627869,
+                0.11999999731779099,
+                0.10999999940395355,
+                0.05000000074505806,
+                0.07000000029802322,
+                0.10999999940395355,
+                0.09000000357627869,
+                0.12999999523162842,
+                0.12999999523162842
+            ],
+            "tvd": 0.09959998845160008
+        },
+        {
+            "window_id": 11,
+            "num_samples": 100,
+            "mean_confidence": 0.9449579119682312,
+            "mean_entropy": 0.15152066946029663,
+            "normalized_entropy": 0.06580459326505661,
+            "predicted_class_distribution": [
+                0.15000000596046448,
+                0.15000000596046448,
+                0.05000000074505806,
+                0.07000000029802322,
+                0.11999999731779099,
+                0.10000000149011612,
+                0.14000000059604645,
+                0.10000000149011612,
+                0.029999999329447746,
+                0.09000000357627869
+            ],
+            "tvd": 0.15760000294297935
+        },
+        {
+            "window_id": 12,
+            "num_samples": 100,
+            "mean_confidence": 0.9322772026062012,
+            "mean_entropy": 0.1950981765985489,
+            "normalized_entropy": 0.08473005890846252,
+            "predicted_class_distribution": [
+                0.10999999940395355,
+                0.07999999821186066,
+                0.10999999940395355,
+                0.10999999940395355,
+                0.14000000059604645,
+                0.09000000357627869,
+                0.12999999523162842,
+                0.09000000357627869,
+                0.029999999329447746,
+                0.10999999940395355
+            ],
+            "tvd": 0.10039999795109034
+        },
+        {
+            "window_id": 13,
+            "num_samples": 100,
+            "mean_confidence": 0.9518731832504272,
+            "mean_entropy": 0.13153895735740662,
+            "normalized_entropy": 0.057126641273498535,
+            "predicted_class_distribution": [
+                0.05000000074505806,
+                0.11999999731779099,
+                0.11999999731779099,
+                0.10000000149011612,
+                0.11999999731779099,
+                0.10000000149011612,
+                0.10999999940395355,
+                0.10000000149011612,
+                0.09000000357627869,
+                0.09000000357627869
+            ],
+            "tvd": 0.06839999098479749
+        },
+        {
+            "window_id": 14,
+            "num_samples": 100,
+            "mean_confidence": 0.9520825147628784,
+            "mean_entropy": 0.13473613560199738,
+            "normalized_entropy": 0.05851515755057335,
+            "predicted_class_distribution": [
+                0.07000000029802322,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.10000000149011612,
+                0.14000000059604645,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.07999999821186066,
+                0.09000000357627869,
+                0.10000000149011612
+            ],
+            "tvd": 0.09239999627470971
+        },
+        {
+            "window_id": 15,
+            "num_samples": 100,
+            "mean_confidence": 0.9316784739494324,
+            "mean_entropy": 0.20044134557247162,
+            "normalized_entropy": 0.08705057203769684,
+            "predicted_class_distribution": [
+                0.14000000059604645,
+                0.05999999865889549,
+                0.10999999940395355,
+                0.11999999731779099,
+                0.11999999731779099,
+                0.07000000029802322,
+                0.05000000074505806,
+                0.09000000357627869,
+                0.07999999821186066,
+                0.1599999964237213
+            ],
+            "tvd": 0.13919999478459358
+        },
+        {
+            "window_id": 16,
+            "num_samples": 100,
+            "mean_confidence": 0.948768675327301,
+            "mean_entropy": 0.14458461105823517,
+            "normalized_entropy": 0.06279230117797852,
+            "predicted_class_distribution": [
+                0.09000000357627869,
+                0.15000000596046448,
+                0.10000000149011612,
+                0.11999999731779099,
+                0.07000000029802322,
+                0.03999999910593033,
+                0.10000000149011612,
+                0.11999999731779099,
+                0.14000000059604645,
+                0.07000000029802322
+            ],
+            "tvd": 0.12359999895691873
+        },
+        {
+            "window_id": 17,
+            "num_samples": 100,
+            "mean_confidence": 0.9423191547393799,
+            "mean_entropy": 0.17497418820858002,
+            "normalized_entropy": 0.07599032670259476,
+            "predicted_class_distribution": [
+                0.10999999940395355,
+                0.17000000178813934,
+                0.07000000029802322,
+                0.07000000029802322,
+                0.10999999940395355,
+                0.10999999940395355,
+                0.07999999821186066,
+                0.07999999821186066,
+                0.07999999821186066,
+                0.11999999731779099
+            ],
+            "tvd": 0.12440000104308127
+        },
+        {
+            "window_id": 18,
+            "num_samples": 100,
+            "mean_confidence": 0.9264225959777832,
+            "mean_entropy": 0.20049121975898743,
+            "normalized_entropy": 0.0870722308754921,
+            "predicted_class_distribution": [
+                0.07000000029802322,
+                0.07999999821186066,
+                0.10999999940395355,
+                0.12999999523162842,
+                0.14000000059604645,
+                0.11999999731779099,
+                0.05999999865889549,
+                0.09000000357627869,
+                0.10999999940395355,
+                0.09000000357627869
+            ],
+            "tvd": 0.11719999381601812
+        },
+        {
+            "window_id": 19,
+            "num_samples": 100,
+            "mean_confidence": 0.9477325677871704,
+            "mean_entropy": 0.13994355499744415,
+            "normalized_entropy": 0.060776714235544205,
+            "predicted_class_distribution": [
+                0.07999999821186066,
+                0.15000000596046448,
+                0.11999999731779099,
+                0.11999999731779099,
+                0.07999999821186066,
+                0.09000000357627869,
+                0.10000000149011612,
+                0.07999999821186066,
+                0.07000000029802322,
+                0.10999999940395355
+            ],
+            "tvd": 0.0964000035762787
+        },
+        {
+            "window_id": 20,
+            "num_samples": 100,
+            "mean_confidence": 0.9284707903862,
+            "mean_entropy": 0.19487498700618744,
+            "normalized_entropy": 0.08463312685489655,
+            "predicted_class_distribution": [
+                0.10000000149011612,
+                0.10999999940395355,
+                0.10999999940395355,
+                0.14000000059604645,
+                0.11999999731779099,
+                0.07000000029802322,
+                0.07000000029802322,
+                0.09000000357627869,
+                0.10999999940395355,
+                0.07999999821186066
+            ],
+            "tvd": 0.0767999961256981
+        },
+        {
+            "window_id": 21,
+            "num_samples": 100,
+            "mean_confidence": 0.9444994926452637,
+            "mean_entropy": 0.1628502905368805,
+            "normalized_entropy": 0.0707249790430069,
+            "predicted_class_distribution": [
+                0.11999999731779099,
+                0.15000000596046448,
+                0.07999999821186066,
+                0.07999999821186066,
+                0.10999999940395355,
+                0.05999999865889549,
+                0.07999999821186066,
+                0.12999999523162842,
+                0.10999999940395355,
+                0.07999999821186066
+            ],
+            "tvd": 0.11160000290572641
+        },
+        {
+            "window_id": 22,
+            "num_samples": 100,
+            "mean_confidence": 0.9354468584060669,
+            "mean_entropy": 0.17420470714569092,
+            "normalized_entropy": 0.07565613836050034,
+            "predicted_class_distribution": [
+                0.10000000149011612,
+                0.11999999731779099,
+                0.10000000149011612,
+                0.07999999821186066,
+                0.03999999910593033,
+                0.09000000357627869,
+                0.11999999731779099,
+                0.12999999523162842,
+                0.07000000029802322,
+                0.15000000596046448
+            ],
+            "tvd": 0.11840000089406967
+        },
+        {
+            "window_id": 23,
+            "num_samples": 100,
+            "mean_confidence": 0.9535655975341797,
+            "mean_entropy": 0.13403962552547455,
+            "normalized_entropy": 0.05821266770362854,
+            "predicted_class_distribution": [
+                0.11999999731779099,
+                0.05000000074505806,
+                0.03999999910593033,
+                0.12999999523162842,
+                0.10999999940395355,
+                0.10000000149011612,
+                0.10000000149011612,
+                0.18000000715255737,
+                0.10999999940395355,
+                0.05999999865889549
+            ],
+            "tvd": 0.1556
+        },
+        {
+            "window_id": 24,
+            "num_samples": 100,
+            "mean_confidence": 0.9325514435768127,
+            "mean_entropy": 0.1826474368572235,
+            "normalized_entropy": 0.07932277023792267,
+            "predicted_class_distribution": [
+                0.17000000178813934,
+                0.07000000029802322,
+                0.10000000149011612,
+                0.07000000029802322,
+                0.12999999523162842,
+                0.07999999821186066,
+                0.10000000149011612,
+                0.07000000029802322,
+                0.09000000357627869,
+                0.11999999731779099
+            ],
+            "tvd": 0.11559999582767486
+        }
+    ],
+    "scored_windows": [
+        {
+            "window_id": 0,
+            "mean_confidence": 0.95122891664505,
+            "normalized_entropy": 0.06099111959338188,
+            "tvd": 0.0863999924004078,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.0
+        },
+        {
+            "window_id": 1,
+            "mean_confidence": 0.9379462599754333,
+            "normalized_entropy": 0.07679665833711624,
+            "tvd": 0.08039999806284903,
+            "confidence_deviation": 0.3020965224417309,
+            "entropy_deviation": 0.3025027882431123,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.3025027882431123
+        },
+        {
+            "window_id": 2,
+            "mean_confidence": 0.9541953206062317,
+            "normalized_entropy": 0.060261860489845276,
+            "tvd": 0.12240000089406969,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.12263469849264948,
+            "combined_score": 0.12263469849264948
+        },
+        {
+            "window_id": 3,
+            "mean_confidence": 0.9537912607192993,
+            "normalized_entropy": 0.06184527277946472,
+            "tvd": 0.14199999538064004,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.7235445520721836,
+            "combined_score": 0.7235445520721836
+        },
+        {
+            "window_id": 4,
+            "mean_confidence": 0.9454271197319031,
+            "normalized_entropy": 0.07183646410703659,
+            "tvd": 0.09159999403953553,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.0
+        },
+        {
+            "window_id": 5,
+            "mean_confidence": 0.9271169304847717,
+            "normalized_entropy": 0.08586372435092926,
+            "tvd": 0.14120000078231096,
+            "confidence_deviation": 1.0502285850921544,
+            "entropy_deviation": 0.855467576139887,
+            "tvd_deviation": 0.6990177779817249,
+            "combined_score": 1.0502285850921544
+        },
+        {
+            "window_id": 6,
+            "mean_confidence": 0.9303689002990723,
+            "normalized_entropy": 0.08516032993793488,
+            "tvd": 0.14959999083578585,
+            "confidence_deviation": 0.825569903596913,
+            "entropy_deviation": 0.8125703101668946,
+            "tvd_deviation": 0.9565503398690107,
+            "combined_score": 0.9565503398690107
+        },
+        {
+            "window_id": 7,
+            "mean_confidence": 0.9391382336616516,
+            "normalized_entropy": 0.07012709230184555,
+            "tvd": 0.12439999932944773,
+            "confidence_deviation": 0.2197503593423002,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.18395199976973844,
+            "combined_score": 0.2197503593423002
+        },
+        {
+            "window_id": 8,
+            "mean_confidence": 0.9601060748100281,
+            "normalized_entropy": 0.05512070655822754,
+            "tvd": 0.15639999716877936,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 1.1650295214677016,
+            "combined_score": 1.1650295214677016
+        },
+        {
+            "window_id": 9,
+            "mean_confidence": 0.9403077960014343,
+            "normalized_entropy": 0.07479295134544373,
+            "tvd": 0.12239999467283488,
+            "confidence_deviation": 0.13895245893540803,
+            "entropy_deviation": 0.18030455896259853,
+            "tvd_deviation": 0.12263450775783584,
+            "combined_score": 0.18030455896259853
+        },
+        {
+            "window_id": 10,
+            "mean_confidence": 0.9311363101005554,
+            "normalized_entropy": 0.08462336659431458,
+            "tvd": 0.09959998845160008,
+            "confidence_deviation": 0.7725542595372484,
+            "entropy_deviation": 0.7798230222392449,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.7798230222392449
+        },
+        {
+            "window_id": 11,
+            "mean_confidence": 0.9449579119682312,
+            "normalized_entropy": 0.06580459326505661,
+            "tvd": 0.15760000294297935,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 1.2018201080448148,
+            "combined_score": 1.2018201080448148
+        },
+        {
+            "window_id": 12,
+            "mean_confidence": 0.9322772026062012,
+            "normalized_entropy": 0.08473005890846252,
+            "tvd": 0.10039999795109034,
+            "confidence_deviation": 0.6937369824152261,
+            "entropy_deviation": 0.7863297679465288,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.7863297679465288
+        },
+        {
+            "window_id": 13,
+            "mean_confidence": 0.9518731832504272,
+            "normalized_entropy": 0.057126641273498535,
+            "tvd": 0.06839999098479749,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.0
+        },
+        {
+            "window_id": 14,
+            "mean_confidence": 0.9520825147628784,
+            "normalized_entropy": 0.05851515755057335,
+            "tvd": 0.09239999627470971,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.0
+        },
+        {
+            "window_id": 15,
+            "mean_confidence": 0.9316784739494324,
+            "normalized_entropy": 0.08705057203769684,
+            "tvd": 0.13919999478459358,
+            "confidence_deviation": 0.7350994790815818,
+            "entropy_deviation": 0.9278487607898508,
+            "tvd_deviation": 0.6377002448533349,
+            "combined_score": 0.9278487607898508
+        },
+        {
+            "window_id": 16,
+            "mean_confidence": 0.948768675327301,
+            "normalized_entropy": 0.06279230117797852,
+            "tvd": 0.12359999895691873,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.15942504864996315,
+            "combined_score": 0.15942504864996315
+        },
+        {
+            "window_id": 17,
+            "mean_confidence": 0.9423191547393799,
+            "normalized_entropy": 0.07599032670259476,
+            "tvd": 0.12440000104308127,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.2533277849313048,
+            "tvd_deviation": 0.18395205230747158,
+            "combined_score": 0.2533277849313048
+        },
+        {
+            "window_id": 18,
+            "mean_confidence": 0.9264225959777832,
+            "normalized_entropy": 0.0870722308754921,
+            "tvd": 0.11719999381601812,
+            "confidence_deviation": 1.0981959045213607,
+            "entropy_deviation": 0.9291696483436968,
+            "tvd_deviation": 0.0,
+            "combined_score": 1.0981959045213607
+        },
+        {
+            "window_id": 19,
+            "mean_confidence": 0.9477325677871704,
+            "normalized_entropy": 0.060776714235544205,
+            "tvd": 0.0964000035762787,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.0
+        },
+        {
+            "window_id": 20,
+            "mean_confidence": 0.9284707903862,
+            "normalized_entropy": 0.08463312685489655,
+            "tvd": 0.0767999961256981,
+            "confidence_deviation": 0.9566986946710889,
+            "entropy_deviation": 0.78041826224459,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.9566986946710889
+        },
+        {
+            "window_id": 21,
+            "mean_confidence": 0.9444994926452637,
+            "normalized_entropy": 0.0707249790430069,
+            "tvd": 0.11160000290572641,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.0
+        },
+        {
+            "window_id": 22,
+            "mean_confidence": 0.9354468584060669,
+            "normalized_entropy": 0.07565613836050034,
+            "tvd": 0.11840000089406967,
+            "confidence_deviation": 0.4747648721391221,
+            "entropy_deviation": 0.23294694890096207,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.4747648721391221
+        },
+        {
+            "window_id": 23,
+            "mean_confidence": 0.9535655975341797,
+            "normalized_entropy": 0.05821266770362854,
+            "tvd": 0.1556,
+            "confidence_deviation": 0.0,
+            "entropy_deviation": 0.0,
+            "tvd_deviation": 1.1405026685706436,
+            "combined_score": 1.1405026685706436
+        },
+        {
+            "window_id": 24,
+            "mean_confidence": 0.9325514435768127,
+            "normalized_entropy": 0.07932277023792267,
+            "tvd": 0.11559999582767486,
+            "confidence_deviation": 0.6747913530312636,
+            "entropy_deviation": 0.4565604436417763,
+            "tvd_deviation": 0.0,
+            "combined_score": 0.6747913530312636
+        }
+    ],
+    "methodological_notes": [
+        "Only the score-fitting partition was used.",
+        "Conformal calibration and clean monitoring partitions were not used.",
+        "Target labels were not used for prediction signal extraction.",
+        "The pooled predicted-class distribution includes each window's own predictions.",
+        "Window TVD values therefore have a self-inclusion effect.",
+        "The combined score measures observable prediction behaviour, not calibration error.",
+        "MAD scale floors are numerical safeguards, not statistical guarantees."
+    ]
+}
