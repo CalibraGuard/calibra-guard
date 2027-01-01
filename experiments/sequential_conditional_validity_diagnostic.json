@@ -1,0 +1,1328 @@
+{
+    "experiment_id": "LF-007",
+    "experiment_name": "sequential_conditional_validity_diagnostic",
+    "base_seed": 20270103,
+    "null_hypothesis": "Calibration and monitoring scores are exchangeable under the same score-generating distribution.",
+    "primary_question": "Does the conditional expected e-factor equal one given the previous raw-score history?",
+    "results": [
+        {
+            "scenario": "continuous",
+            "configuration": {
+                "trials": 2000,
+                "calibration_windows": 25,
+                "monitoring_windows": 20,
+                "epsilon": 0.5,
+                "alpha": 0.05,
+                "candidate_grid_size": 1024
+            },
+            "conditional_on_previous_raw_scores": {
+                "expected_p_value": {
+                    "count": 40000,
+                    "mean": 0.4996391890517762,
+                    "median": 0.4990234375000001,
+                    "minimum": 0.29690867456896547,
+                    "maximum": 0.7158578725961537,
+                    "quantiles": {
+                        "05_percent": 0.4211263020833334,
+                        "25_percent": 0.4663431885754048,
+                        "75_percent": 0.5328142438616071,
+                        "95_percent": 0.5798472198374539
+                    }
+                },
+                "expected_e_factor": {
+                    "count": 40000,
+                    "mean": 1.004133392001694,
+                    "median": 0.968372199811641,
+                    "minimum": 0.6494101215312222,
+                    "maximum": 2.067859580997219,
+                    "quantiles": {
+                        "05_percent": 0.8060964265946533,
+                        "25_percent": 0.8911656338553273,
+                        "75_percent": 1.08119558613653,
+                        "95_percent": 1.3233396459833926
+                    }
+                },
+                "per_window": [
+                    {
+                        "window_id": 0,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0046138988855124,
+                            "median": 0.9651391332950765,
+                            "minimum": 0.6494101215312222,
+                            "maximum": 1.9665485195013623,
+                            "quantiles": {
+                                "05_percent": 0.7843288533865783,
+                                "25_percent": 0.875133479152918,
+                                "75_percent": 1.0849630847242318,
+                                "95_percent": 1.3629549748477496
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 1,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.004519290341147,
+                            "median": 0.9670042838291678,
+                            "minimum": 0.6611778302632906,
+                            "maximum": 2.0026525361953027,
+                            "quantiles": {
+                                "05_percent": 0.7863785903789832,
+                                "25_percent": 0.8776144784711827,
+                                "75_percent": 1.0828105518667268,
+                                "95_percent": 1.3625950422938673
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 2,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0046999995002583,
+                            "median": 0.9671993756540368,
+                            "minimum": 0.6652783302744547,
+                            "maximum": 2.0319115076708263,
+                            "quantiles": {
+                                "05_percent": 0.7895309447977118,
+                                "25_percent": 0.8809279355741457,
+                                "75_percent": 1.0854034680748557,
+                                "95_percent": 1.3590477190545085
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 3,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.004993309886116,
+                            "median": 0.9642107451094238,
+                            "minimum": 0.6752612246737342,
+                            "maximum": 2.067859580997219,
+                            "quantiles": {
+                                "05_percent": 0.7907120781775668,
+                                "25_percent": 0.8824651748538856,
+                                "75_percent": 1.085870062235565,
+                                "95_percent": 1.3543379868567305
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 4,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0043998699224324,
+                            "median": 0.9662674979265209,
+                            "minimum": 0.6767238736070238,
+                            "maximum": 1.9570265594182192,
+                            "quantiles": {
+                                "05_percent": 0.7943044407929107,
+                                "25_percent": 0.8845244017701733,
+                                "75_percent": 1.0859284577247803,
+                                "95_percent": 1.3533855581565868
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 5,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0054449269425718,
+                            "median": 0.9666232099903227,
+                            "minimum": 0.6809300385599463,
+                            "maximum": 1.9833783711576092,
+                            "quantiles": {
+                                "05_percent": 0.7967755547017693,
+                                "25_percent": 0.8880993526295315,
+                                "75_percent": 1.0865184142826712,
+                                "95_percent": 1.3478992854953045
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 6,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.005637602133642,
+                            "median": 0.9657295598373747,
+                            "minimum": 0.6865028097690017,
+                            "maximum": 1.9239023074384158,
+                            "quantiles": {
+                                "05_percent": 0.7994808138602508,
+                                "25_percent": 0.8875787522283409,
+                                "75_percent": 1.087897336292705,
+                                "95_percent": 1.336943335677992
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 7,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0048304914314625,
+                            "median": 0.9659650125079331,
+                            "minimum": 0.6894907923264622,
+                            "maximum": 1.8063837557971705,
+                            "quantiles": {
+                                "05_percent": 0.8032982177532558,
+                                "25_percent": 0.8881813224838259,
+                                "75_percent": 1.0868416469300928,
+                                "95_percent": 1.3338563584963163
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 8,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0050369861905804,
+                            "median": 0.9687406102594898,
+                            "minimum": 0.6923034169176678,
+                            "maximum": 1.794778821653066,
+                            "quantiles": {
+                                "05_percent": 0.805967786191277,
+                                "25_percent": 0.8866104158939381,
+                                "75_percent": 1.086253586712504,
+                                "95_percent": 1.3329311111813316
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 9,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.004900253413351,
+                            "median": 0.9674487925280428,
+                            "minimum": 0.7019609153397632,
+                            "maximum": 1.8165045016150985,
+                            "quantiles": {
+                                "05_percent": 0.8072130066242821,
+                                "25_percent": 0.8888083314649865,
+                                "75_percent": 1.0850046915535179,
+                                "95_percent": 1.3233099761631004
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 10,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.004218931462691,
+                            "median": 0.9680354768831152,
+                            "minimum": 0.7096586762507922,
+                            "maximum": 1.830296340756421,
+                            "quantiles": {
+                                "05_percent": 0.8075200119552944,
+                                "25_percent": 0.8932328418124281,
+                                "75_percent": 1.0792725007826607,
+                                "95_percent": 1.3321927685715862
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 11,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0040449589768528,
+                            "median": 0.9694559158545762,
+                            "minimum": 0.6948012600569764,
+                            "maximum": 1.8550464063617425,
+                            "quantiles": {
+                                "05_percent": 0.8111357194100607,
+                                "25_percent": 0.8938217868931506,
+                                "75_percent": 1.0800507630542107,
+                                "95_percent": 1.319874997025189
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 12,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0036052315449298,
+                            "median": 0.9704351070700101,
+                            "minimum": 0.7009104057085984,
+                            "maximum": 1.874291860243075,
+                            "quantiles": {
+                                "05_percent": 0.8087302338027459,
+                                "25_percent": 0.8933194508233084,
+                                "75_percent": 1.0796090801863436,
+                                "95_percent": 1.3109288503423848
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 13,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0041176049982177,
+                            "median": 0.9695079416359627,
+                            "minimum": 0.7023246891875485,
+                            "maximum": 1.8895899383139192,
+                            "quantiles": {
+                                "05_percent": 0.8108031040067252,
+                                "25_percent": 0.8963158421890184,
+                                "75_percent": 1.077035939346415,
+                                "95_percent": 1.3089619030854653
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 14,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.00395153564855,
+                            "median": 0.9698161515701119,
+                            "minimum": 0.7078386094131448,
+                            "maximum": 1.9128822381837012,
+                            "quantiles": {
+                                "05_percent": 0.8147790624474296,
+                                "25_percent": 0.8960449326199804,
+                                "75_percent": 1.080280957349903,
+                                "95_percent": 1.3017699275285246
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 15,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0029732776284752,
+                            "median": 0.9678764788130256,
+                            "minimum": 0.7022153739280401,
+                            "maximum": 1.9331375014083734,
+                            "quantiles": {
+                                "05_percent": 0.8137365661936397,
+                                "25_percent": 0.8975896773956127,
+                                "75_percent": 1.0762887504628957,
+                                "95_percent": 1.284633429558018
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 16,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0034229735483466,
+                            "median": 0.9686113751427091,
+                            "minimum": 0.7066933672654563,
+                            "maximum": 1.9536630715814391,
+                            "quantiles": {
+                                "05_percent": 0.8182312302054368,
+                                "25_percent": 0.8987922109272147,
+                                "75_percent": 1.076036265887138,
+                                "95_percent": 1.2869287894822234
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 17,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0030193080275434,
+                            "median": 0.9715462911207219,
+                            "minimum": 0.7047271031762771,
+                            "maximum": 1.9749208886959757,
+                            "quantiles": {
+                                "05_percent": 0.8223801028703017,
+                                "25_percent": 0.9023727642267494,
+                                "75_percent": 1.0731462386663053,
+                                "95_percent": 1.2789014959457081
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 18,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0024169146725779,
+                            "median": 0.9726379011760289,
+                            "minimum": 0.7103996639685621,
+                            "maximum": 1.9943992673893107,
+                            "quantiles": {
+                                "05_percent": 0.8223834585514499,
+                                "25_percent": 0.9031517280240484,
+                                "75_percent": 1.0734823814994106,
+                                "95_percent": 1.2731437235408387
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 19,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.001820474878622,
+                            "median": 0.9732923986802083,
+                            "minimum": 0.7122397975776973,
+                            "maximum": 2.014494890632164,
+                            "quantiles": {
+                                "05_percent": 0.8230445989955002,
+                                "25_percent": 0.9032458009186888,
+                                "75_percent": 1.0718397482980522,
+                                "95_percent": 1.2731915175962527
+                            }
+                        }
+                    }
+                ]
+            },
+            "realized_sequential_values": {
+                "p_values": {
+                    "count": 40000,
+                    "mean": 0.49998980288191824,
+                    "median": 0.501962433642911,
+                    "minimum": 4.578906762091923e-06,
+                    "maximum": 0.9999980942378652,
+                    "quantiles": {
+                        "05_percent": 0.04885981937344697,
+                        "25_percent": 0.2500632001937066,
+                        "75_percent": 0.7498094957565739,
+                        "95_percent": 0.9492084963221522
+                    }
+                },
+                "e_factors": {
+                    "count": 40000,
+                    "mean": 1.0155575019847185,
+                    "median": 0.7057232024975384,
+                    "minimum": 0.5000004764412147,
+                    "maximum": 233.66254584079604,
+                    "quantiles": {
+                        "05_percent": 0.5132030111556433,
+                        "25_percent": 0.5774236083268869,
+                        "75_percent": 0.9998736238144271,
+                        "95_percent": 2.2620076840666496
+                    }
+                }
+            },
+            "conditioning_on_previous_p_value_bins": [
+                {
+                    "previous_p_value_interval": [
+                        0.0,
+                        0.2
+                    ],
+                    "count": 7606,
+                    "mean_current_p_value": 0.49956564239433326,
+                    "mean_current_e_factor": 0.9898234764816516
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.2,
+                        0.4
+                    ],
+                    "count": 7578,
+                    "mean_current_p_value": 0.5023134421570751,
+                    "mean_current_e_factor": 1.0251651506866748
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.4,
+                        0.6000000000000001
+                    ],
+                    "count": 7539,
+                    "mean_current_p_value": 0.497182041704842,
+                    "mean_current_e_factor": 1.0327433920109832
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.6000000000000001,
+                        0.8
+                    ],
+                    "count": 7713,
+                    "mean_current_p_value": 0.49653234870266666,
+                    "mean_current_e_factor": 1.0391494290583478
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.8,
+                        1.0
+                    ],
+                    "count": 7564,
+                    "mean_current_p_value": 0.5039674652496713,
+                    "mean_current_e_factor": 0.9973687254682492
+                }
+            ],
+            "interpretation_note": "Conditional raw-score expectations use the known null score distribution and analytically integrate the ideal continuous tie randomizer. The continuous scenario uses numerical quantile integration. Previous-p-value bins are empirical diagnostics, not a proof of conditional independence."
+        },
+        {
+            "scenario": "discrete",
+            "configuration": {
+                "trials": 2000,
+                "calibration_windows": 25,
+                "monitoring_windows": 20,
+                "epsilon": 0.5,
+                "alpha": 0.05,
+                "candidate_grid_size": 6
+            },
+            "conditional_on_previous_raw_scores": {
+                "expected_p_value": {
+                    "count": 40000,
+                    "mean": 0.5003147737878307,
+                    "median": 0.5,
+                    "minimum": 0.2980769230769231,
+                    "maximum": 0.6790123456790123,
+                    "quantiles": {
+                        "05_percent": 0.4238095238095238,
+                        "25_percent": 0.4674796747967479,
+                        "75_percent": 0.5327380952380952,
+                        "95_percent": 0.5763888888888888
+                    }
+                },
+                "expected_e_factor": {
+                    "count": 40000,
+                    "mean": 1.0008604331337676,
+                    "median": 0.9820013725983505,
+                    "minimum": 0.7265385533865272,
+                    "maximum": 2.1335586010076337,
+                    "quantiles": {
+                        "05_percent": 0.8458606777862651,
+                        "25_percent": 0.9180391972869418,
+                        "75_percent": 1.0605718307840695,
+                        "95_percent": 1.21683775216554
+                    }
+                },
+                "per_window": [
+                    {
+                        "window_id": 0,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0005045560217773,
+                            "median": 0.9742571015624403,
+                            "minimum": 0.7265385533865272,
+                            "maximum": 2.000853547547788,
+                            "quantiles": {
+                                "05_percent": 0.8292982885659336,
+                                "25_percent": 0.9052999712846965,
+                                "75_percent": 1.0699162398409208,
+                                "95_percent": 1.2735550975295065
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 1,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0005188485929675,
+                            "median": 0.9768685994248931,
+                            "minimum": 0.7350269802970728,
+                            "maximum": 2.03553004890742,
+                            "quantiles": {
+                                "05_percent": 0.8296367369587763,
+                                "25_percent": 0.9094814047044756,
+                                "75_percent": 1.0612257700844765,
+                                "95_percent": 1.2714439846730656
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 2,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0009365705507762,
+                            "median": 0.9791559988109175,
+                            "minimum": 0.7376729638164998,
+                            "maximum": 2.071991523513936,
+                            "quantiles": {
+                                "05_percent": 0.8297159707181733,
+                                "25_percent": 0.9096562513095833,
+                                "75_percent": 1.0633899773822386,
+                                "95_percent": 1.274763729614789
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 3,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0005380041060001,
+                            "median": 0.9809362421755612,
+                            "minimum": 0.7434352764520606,
+                            "maximum": 2.1007824960087547,
+                            "quantiles": {
+                                "05_percent": 0.8361850611734917,
+                                "25_percent": 0.9123915815640619,
+                                "75_percent": 1.0640292116739964,
+                                "95_percent": 1.251167987630547
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 4,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0006629857127556,
+                            "median": 0.9812462872257486,
+                            "minimum": 0.7425699194567221,
+                            "maximum": 2.1335586010076337,
+                            "quantiles": {
+                                "05_percent": 0.837840421608692,
+                                "25_percent": 0.9120841234583182,
+                                "75_percent": 1.063368018645222,
+                                "95_percent": 1.221864862679712
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 5,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0007794608113658,
+                            "median": 0.9807796992358221,
+                            "minimum": 0.7461361761910128,
+                            "maximum": 2.005164426154445,
+                            "quantiles": {
+                                "05_percent": 0.8398410356887983,
+                                "25_percent": 0.9118742764136061,
+                                "75_percent": 1.0655979073218873,
+                                "95_percent": 1.2157523386786588
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 6,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0001577839285363,
+                            "median": 0.9812177358957475,
+                            "minimum": 0.7508203956626184,
+                            "maximum": 2.0195836500805058,
+                            "quantiles": {
+                                "05_percent": 0.8401311030274952,
+                                "25_percent": 0.9141287244549787,
+                                "75_percent": 1.0631744069936868,
+                                "95_percent": 1.209554577862592
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 7,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0018029008147913,
+                            "median": 0.9824989299810059,
+                            "minimum": 0.7563247286506972,
+                            "maximum": 2.0348005688235933,
+                            "quantiles": {
+                                "05_percent": 0.8434980495668426,
+                                "25_percent": 0.917604777388547,
+                                "75_percent": 1.0642546646643856,
+                                "95_percent": 1.2196598490523451
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 8,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0011717612935922,
+                            "median": 0.9820236942835847,
+                            "minimum": 0.749856274885338,
+                            "maximum": 2.06276813546454,
+                            "quantiles": {
+                                "05_percent": 0.84724765493995,
+                                "25_percent": 0.9162871407472526,
+                                "75_percent": 1.0615994150727628,
+                                "95_percent": 1.2179087004424265
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 9,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0010809804054912,
+                            "median": 0.9819195601914893,
+                            "minimum": 0.7570561567342726,
+                            "maximum": 2.0780234745838815,
+                            "quantiles": {
+                                "05_percent": 0.8460981046645171,
+                                "25_percent": 0.9180738026193156,
+                                "75_percent": 1.062494788894366,
+                                "95_percent": 1.2227486380980137
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 10,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.001199620486204,
+                            "median": 0.980961069320216,
+                            "minimum": 0.7567164552466576,
+                            "maximum": 2.1068259345922815,
+                            "quantiles": {
+                                "05_percent": 0.850235903391592,
+                                "25_percent": 0.9201999595332836,
+                                "75_percent": 1.0622044079382045,
+                                "95_percent": 1.22213153547432
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 11,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0003846866478048,
+                            "median": 0.9806361064575804,
+                            "minimum": 0.7619766864366729,
+                            "maximum": 1.8884219194465723,
+                            "quantiles": {
+                                "05_percent": 0.8512184925492124,
+                                "25_percent": 0.9195487025087796,
+                                "75_percent": 1.0601475652347925,
+                                "95_percent": 1.2123190232863317
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 12,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 0.9999411905117594,
+                            "median": 0.9815844124919584,
+                            "minimum": 0.7666504618256573,
+                            "maximum": 1.9131271983106175,
+                            "quantiles": {
+                                "05_percent": 0.8534169052921547,
+                                "25_percent": 0.9207910417814599,
+                                "75_percent": 1.05839355723673,
+                                "95_percent": 1.2086914369801507
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 13,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0002216920075,
+                            "median": 0.9822906470072647,
+                            "minimum": 0.758278694859153,
+                            "maximum": 1.8959382906985636,
+                            "quantiles": {
+                                "05_percent": 0.8541702347083289,
+                                "25_percent": 0.9211647809645078,
+                                "75_percent": 1.0572979448688309,
+                                "95_percent": 1.208628591669521
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 14,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0007975016677957,
+                            "median": 0.9829727612439878,
+                            "minimum": 0.760265116941786,
+                            "maximum": 1.9094086958737138,
+                            "quantiles": {
+                                "05_percent": 0.8547121921383602,
+                                "25_percent": 0.9228802008890136,
+                                "75_percent": 1.05876785856703,
+                                "95_percent": 1.2022065065938967
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 15,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0011668164302983,
+                            "median": 0.9830210583078876,
+                            "minimum": 0.7526448904113072,
+                            "maximum": 1.89719627523221,
+                            "quantiles": {
+                                "05_percent": 0.8554939335312474,
+                                "25_percent": 0.9242626078004756,
+                                "75_percent": 1.0550399882440868,
+                                "95_percent": 1.1987162816847905
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 16,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0012791082284074,
+                            "median": 0.9850110705737006,
+                            "minimum": 0.7599801474716164,
+                            "maximum": 1.9083642961129557,
+                            "quantiles": {
+                                "05_percent": 0.8597715052143765,
+                                "25_percent": 0.9263361564809133,
+                                "75_percent": 1.0573045266081003,
+                                "95_percent": 1.1996396288144195
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 17,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0011422114134463,
+                            "median": 0.9858810196717527,
+                            "minimum": 0.7618497783544348,
+                            "maximum": 1.522355694143017,
+                            "quantiles": {
+                                "05_percent": 0.8607858139731369,
+                                "25_percent": 0.9275224685417225,
+                                "75_percent": 1.0558651820256688,
+                                "95_percent": 1.1985770663405066
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 18,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0012832010888497,
+                            "median": 0.9850828474679695,
+                            "minimum": 0.7637680518836194,
+                            "maximum": 1.5272242863040573,
+                            "quantiles": {
+                                "05_percent": 0.8619775875786982,
+                                "25_percent": 0.9275333360289985,
+                                "75_percent": 1.0567519396707497,
+                                "95_percent": 1.1973769172715176
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 19,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0016387819552306,
+                            "median": 0.9868314440013115,
+                            "minimum": 0.7565151147086355,
+                            "maximum": 1.5369725031588488,
+                            "quantiles": {
+                                "05_percent": 0.8644357526212332,
+                                "25_percent": 0.9292695918510447,
+                                "75_percent": 1.0548864296715244,
+                                "95_percent": 1.1937755762027826
+                            }
+                        }
+                    }
+                ]
+            },
+            "realized_sequential_values": {
+                "p_values": {
+                    "count": 40000,
+                    "mean": 0.49994967006145336,
+                    "median": 0.5004785000484542,
+                    "minimum": 2.1087758822220987e-05,
+                    "maximum": 0.9999958445975669,
+                    "quantiles": {
+                        "05_percent": 0.049641589876364016,
+                        "25_percent": 0.25032154001955276,
+                        "75_percent": 0.7481316303446159,
+                        "95_percent": 0.9480570211660305
+                    }
+                },
+                "e_factors": {
+                    "count": 40000,
+                    "mean": 1.0114462296393405,
+                    "median": 0.7067686732396447,
+                    "minimum": 0.500001038853846,
+                    "maximum": 108.88167451291467,
+                    "quantiles": {
+                        "05_percent": 0.5135145753261157,
+                        "25_percent": 0.5780707514896088,
+                        "75_percent": 0.9993575401073398,
+                        "95_percent": 2.244125617172152
+                    }
+                }
+            },
+            "conditioning_on_previous_p_value_bins": [
+                {
+                    "previous_p_value_interval": [
+                        0.0,
+                        0.2
+                    ],
+                    "count": 7566,
+                    "mean_current_p_value": 0.4973414893185175,
+                    "mean_current_e_factor": 1.018030096695827
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.2,
+                        0.4
+                    ],
+                    "count": 7522,
+                    "mean_current_p_value": 0.5052457782225747,
+                    "mean_current_e_factor": 0.9784503205573996
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.4,
+                        0.6000000000000001
+                    ],
+                    "count": 7771,
+                    "mean_current_p_value": 0.4965099050479968,
+                    "mean_current_e_factor": 1.0341664869790421
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.6000000000000001,
+                        0.8
+                    ],
+                    "count": 7630,
+                    "mean_current_p_value": 0.503234056473664,
+                    "mean_current_e_factor": 1.0166426172048852
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.8,
+                        1.0
+                    ],
+                    "count": 7511,
+                    "mean_current_p_value": 0.49854916187041337,
+                    "mean_current_e_factor": 1.0054829412453725
+                }
+            ],
+            "interpretation_note": "Conditional raw-score expectations use the known null score distribution and analytically integrate the ideal continuous tie randomizer. The continuous scenario uses numerical quantile integration. Previous-p-value bins are empirical diagnostics, not a proof of conditional independence."
+        },
+        {
+            "scenario": "constant",
+            "configuration": {
+                "trials": 2000,
+                "calibration_windows": 25,
+                "monitoring_windows": 20,
+                "epsilon": 0.5,
+                "alpha": 0.05,
+                "candidate_grid_size": 1
+            },
+            "conditional_on_previous_raw_scores": {
+                "expected_p_value": {
+                    "count": 40000,
+                    "mean": 0.5,
+                    "median": 0.5,
+                    "minimum": 0.5,
+                    "maximum": 0.5,
+                    "quantiles": {
+                        "05_percent": 0.5,
+                        "25_percent": 0.5,
+                        "75_percent": 0.5,
+                        "95_percent": 0.5
+                    }
+                },
+                "expected_e_factor": {
+                    "count": 40000,
+                    "mean": 1.0,
+                    "median": 1.0,
+                    "minimum": 1.0,
+                    "maximum": 1.0,
+                    "quantiles": {
+                        "05_percent": 1.0,
+                        "25_percent": 1.0,
+                        "75_percent": 1.0,
+                        "95_percent": 1.0
+                    }
+                },
+                "per_window": [
+                    {
+                        "window_id": 0,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 1,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 2,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 3,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 4,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 5,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 6,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 7,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 8,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 9,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 10,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 11,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 12,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 13,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 14,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 15,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 16,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 17,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 18,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    },
+                    {
+                        "window_id": 19,
+                        "conditional_expected_e_factor": {
+                            "count": 2000,
+                            "mean": 1.0,
+                            "median": 1.0,
+                            "minimum": 1.0,
+                            "maximum": 1.0,
+                            "quantiles": {
+                                "05_percent": 1.0,
+                                "25_percent": 1.0,
+                                "75_percent": 1.0,
+                                "95_percent": 1.0
+                            }
+                        }
+                    }
+                ]
+            },
+            "realized_sequential_values": {
+                "p_values": {
+                    "count": 40000,
+                    "mean": 0.4986404263191522,
+                    "median": 0.4982483952541162,
+                    "minimum": 4.200803770743056e-05,
+                    "maximum": 0.9999722973171128,
+                    "quantiles": {
+                        "05_percent": 0.050345276342053956,
+                        "25_percent": 0.24780969359938446,
+                        "75_percent": 0.7476290714697233,
+                        "95_percent": 0.9491879095679013
+                    }
+                },
+                "e_factors": {
+                    "count": 40000,
+                    "mean": 0.9999017499656194,
+                    "median": 0.7083486166617279,
+                    "minimum": 0.5000069258146199,
+                    "maximum": 77.14429362867729,
+                    "quantiles": {
+                        "05_percent": 0.5132085765115048,
+                        "25_percent": 0.5782650093920683,
+                        "75_percent": 1.0044096092713228,
+                        "95_percent": 2.2283871345285786
+                    }
+                }
+            },
+            "conditioning_on_previous_p_value_bins": [
+                {
+                    "previous_p_value_interval": [
+                        0.0,
+                        0.2
+                    ],
+                    "count": 7628,
+                    "mean_current_p_value": 0.5010364051431637,
+                    "mean_current_e_factor": 0.986001372545885
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.2,
+                        0.4
+                    ],
+                    "count": 7628,
+                    "mean_current_p_value": 0.5055261803417133,
+                    "mean_current_e_factor": 1.0009100016818928
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.4,
+                        0.6000000000000001
+                    ],
+                    "count": 7552,
+                    "mean_current_p_value": 0.5051328564464341,
+                    "mean_current_e_factor": 1.0128379077851992
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.6000000000000001,
+                        0.8
+                    ],
+                    "count": 7656,
+                    "mean_current_p_value": 0.4951586221408091,
+                    "mean_current_e_factor": 0.9955854491938573
+                },
+                {
+                    "previous_p_value_interval": [
+                        0.8,
+                        1.0
+                    ],
+                    "count": 7536,
+                    "mean_current_p_value": 0.4880418553458762,
+                    "mean_current_e_factor": 1.0088171833181594
+                }
+            ],
+            "interpretation_note": "Conditional raw-score expectations use the known null score distribution and analytically integrate the ideal continuous tie randomizer. The continuous scenario uses numerical quantile integration. Previous-p-value bins are empirical diagnostics, not a proof of conditional independence."
+        }
+    ],
+    "limitations": [
+        "Monte Carlo histories are sampled from the specified null distributions.",
+        "Continuous conditional expectations use numerical quantile integration.",
+        "The tie randomizer is integrated as an ideal continuous uniform variable for conditional expectation calculations.",
+        "The production implementation uses finite-resolution pseudorandom tie-breaking.",
+        "Previous-p-value binning is descriptive and does not establish independence.",
+        "This experiment does not by itself prove or disprove validity under every possible filtration."
+    ]
+}

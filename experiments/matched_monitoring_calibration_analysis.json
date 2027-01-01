@@ -1,0 +1,590 @@
+{
+    "experiment_id": "LF-007",
+    "experiment_name": "matched_monitoring_and_calibration_statistical_analysis",
+    "stage": "statistical_analysis",
+    "num_conditions": 25,
+    "monitoring_source": "experiments\\corruption_sequential_monitoring_results.json",
+    "calibration_source": "experiments\\matched_corruption_calibration_results.json",
+    "analysis_unit": "One corruption-severity condition, with 5000 matched samples.",
+    "correlation_interpretation": "Descriptive condition-level correlations. Conditions share underlying samples and are not independent experimental datasets.",
+    "pooled_correlations": {
+        "mean_monitoring_score": {
+            "ece": {
+                "pearson": 0.9581350195828374,
+                "spearman": 0.9900000000000001
+            },
+            "nll": {
+                "pearson": 0.9597992796657362,
+                "spearman": 0.9961538461538462
+            },
+            "brier_score": {
+                "pearson": 0.9771479950276916,
+                "spearman": 0.9961538461538462
+            },
+            "accuracy": {
+                "pearson": -0.985093752120547,
+                "spearman": -0.9969230769230769
+            }
+        },
+        "maximum_monitoring_score": {
+            "ece": {
+                "pearson": 0.9463384509478208,
+                "spearman": 0.9761538461538463
+            },
+            "nll": {
+                "pearson": 0.946050568583808,
+                "spearman": 0.9869230769230769
+            },
+            "brier_score": {
+                "pearson": 0.9675283695320839,
+                "spearman": 0.9869230769230769
+            },
+            "accuracy": {
+                "pearson": -0.9768080528314185,
+                "spearman": -0.9869230769230769
+            }
+        },
+        "maximum_martingale": {
+            "ece": {
+                "pearson": 0.3430795937075905,
+                "spearman": 0.8938461538461538
+            },
+            "nll": {
+                "pearson": 0.3322794914576739,
+                "spearman": 0.8815384615384615
+            },
+            "brier_score": {
+                "pearson": 0.33468349276446563,
+                "spearman": 0.8815384615384615
+            },
+            "accuracy": {
+                "pearson": -0.32696776145014994,
+                "spearman": -0.8876923076923076
+            }
+        },
+        "final_martingale": {
+            "ece": {
+                "pearson": 0.33823844111672446,
+                "spearman": 0.8369230769230769
+            },
+            "nll": {
+                "pearson": 0.32708819673315476,
+                "spearman": 0.8330769230769232
+            },
+            "brier_score": {
+                "pearson": 0.32971227585699664,
+                "spearman": 0.8330769230769232
+            },
+            "accuracy": {
+                "pearson": -0.32172496037148474,
+                "spearman": -0.8446153846153847
+            }
+        }
+    },
+    "per_corruption_severity_trends": {
+        "brightness": {
+            "num_severity_levels": 5,
+            "severity_correlations": {
+                "mean_monitoring_score": {
+                    "pearson": 0.9068040622645116,
+                    "spearman": 0.9999999999999999
+                },
+                "ece": {
+                    "pearson": 0.9821273335775232,
+                    "spearman": 0.9999999999999999
+                },
+                "nll": {
+                    "pearson": 0.9422921136155827,
+                    "spearman": 0.9999999999999999
+                },
+                "brier_score": {
+                    "pearson": 0.951606242852795,
+                    "spearman": 0.9999999999999999
+                },
+                "accuracy": {
+                    "pearson": -0.966043669880138,
+                    "spearman": -0.9999999999999999
+                }
+            }
+        },
+        "contrast": {
+            "num_severity_levels": 5,
+            "severity_correlations": {
+                "mean_monitoring_score": {
+                    "pearson": 0.920114171681379,
+                    "spearman": 0.9999999999999999
+                },
+                "ece": {
+                    "pearson": 0.8962264713327379,
+                    "spearman": 0.9999999999999999
+                },
+                "nll": {
+                    "pearson": 0.8687082065497848,
+                    "spearman": 0.9999999999999999
+                },
+                "brier_score": {
+                    "pearson": 0.9148609350870127,
+                    "spearman": 0.9999999999999999
+                },
+                "accuracy": {
+                    "pearson": -0.910987065550417,
+                    "spearman": -0.9999999999999999
+                }
+            }
+        },
+        "fog": {
+            "num_severity_levels": 5,
+            "severity_correlations": {
+                "mean_monitoring_score": {
+                    "pearson": 0.8950458553106528,
+                    "spearman": 0.9999999999999999
+                },
+                "ece": {
+                    "pearson": 0.8522557388406004,
+                    "spearman": 0.9999999999999999
+                },
+                "nll": {
+                    "pearson": 0.8492614862742932,
+                    "spearman": 0.9999999999999999
+                },
+                "brier_score": {
+                    "pearson": 0.8731045921727406,
+                    "spearman": 0.9999999999999999
+                },
+                "accuracy": {
+                    "pearson": -0.8752639974126237,
+                    "spearman": -0.9999999999999999
+                }
+            }
+        },
+        "gaussian_noise": {
+            "num_severity_levels": 5,
+            "severity_correlations": {
+                "mean_monitoring_score": {
+                    "pearson": 0.966515484234447,
+                    "spearman": 0.9999999999999999
+                },
+                "ece": {
+                    "pearson": 0.9767280319211998,
+                    "spearman": 0.9999999999999999
+                },
+                "nll": {
+                    "pearson": 0.984221235713667,
+                    "spearman": 0.9999999999999999
+                },
+                "brier_score": {
+                    "pearson": 0.9701802580527417,
+                    "spearman": 0.9999999999999999
+                },
+                "accuracy": {
+                    "pearson": -0.963517932468444,
+                    "spearman": -0.9999999999999999
+                }
+            }
+        },
+        "motion_blur": {
+            "num_severity_levels": 5,
+            "severity_correlations": {
+                "mean_monitoring_score": {
+                    "pearson": 0.9616448399412171,
+                    "spearman": 0.8999999999999998
+                },
+                "ece": {
+                    "pearson": 0.9586205268555866,
+                    "spearman": 0.8999999999999998
+                },
+                "nll": {
+                    "pearson": 0.9597569045037431,
+                    "spearman": 0.8999999999999998
+                },
+                "brier_score": {
+                    "pearson": 0.9576048534637664,
+                    "spearman": 0.8999999999999998
+                },
+                "accuracy": {
+                    "pearson": -0.9612352531815435,
+                    "spearman": -0.8999999999999998
+                }
+            }
+        }
+    },
+    "detection_summary": {
+        "total_conditions": 25,
+        "detected_conditions": 20,
+        "non_detected_conditions": 5,
+        "detection_rate": 0.8,
+        "detected_condition_metrics": {
+            "ece": 0.17926511112600566,
+            "nll": 1.3467175006866454,
+            "brier_score": 0.49805913120508194,
+            "accuracy": 67.0899997651577
+        },
+        "non_detected_condition_metrics": {
+            "ece": 0.034051864966750146,
+            "nll": 0.2982553243637085,
+            "brier_score": 0.1444661021232605,
+            "accuracy": 90.27199864387512
+        }
+    },
+    "condition_records": [
+        {
+            "corruption": "brightness",
+            "severity": 1,
+            "mean_monitoring_score": 0.7690373961667661,
+            "maximum_monitoring_score": 3.1394482597114446,
+            "maximum_martingale": 7.626537503817935,
+            "final_martingale": 0.001634432182811771,
+            "first_alarm_window": null,
+            "alarm_detected": false,
+            "ece": 0.029528915882110596,
+            "nll": 0.26196998357772827,
+            "brier_score": 0.12857511639595032,
+            "accuracy": 91.29999876022339
+        },
+        {
+            "corruption": "brightness",
+            "severity": 2,
+            "mean_monitoring_score": 0.8822163739245468,
+            "maximum_monitoring_score": 3.1885020922813943,
+            "maximum_martingale": 111.77578911397782,
+            "final_martingale": 0.057207207384246894,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.03123476728796959,
+            "nll": 0.27821555733680725,
+            "brier_score": 0.13638508319854736,
+            "accuracy": 90.83999991416931
+        },
+        {
+            "corruption": "brightness",
+            "severity": 3,
+            "mean_monitoring_score": 1.0662590752165,
+            "maximum_monitoring_score": 3.495088803107153,
+            "maximum_martingale": 39.54012342068631,
+            "final_martingale": 0.05262651682571014,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.0391334630548954,
+            "nll": 0.308933287858963,
+            "brier_score": 0.15067645907402039,
+            "accuracy": 89.80000019073486
+        },
+        {
+            "corruption": "brightness",
+            "severity": 4,
+            "mean_monitoring_score": 1.2180931998572604,
+            "maximum_monitoring_score": 3.5449400379089564,
+            "maximum_martingale": 17.53716229417924,
+            "final_martingale": 0.07881249037533543,
+            "first_alarm_window": null,
+            "alarm_detected": false,
+            "ece": 0.0446891263127327,
+            "nll": 0.345866858959198,
+            "brier_score": 0.16638964414596558,
+            "accuracy": 88.59999775886536
+        },
+        {
+            "corruption": "brightness",
+            "severity": 5,
+            "mean_monitoring_score": 2.0286187947122176,
+            "maximum_monitoring_score": 4.883702058419233,
+            "maximum_martingale": 187.2775839666207,
+            "final_martingale": 78.20500748695905,
+            "first_alarm_window": 3,
+            "alarm_detected": true,
+            "ece": 0.05352956801652908,
+            "nll": 0.4443456530570984,
+            "brier_score": 0.20685690641403198,
+            "accuracy": 86.33999824523926
+        },
+        {
+            "corruption": "contrast",
+            "severity": 1,
+            "mean_monitoring_score": 0.9018064931994594,
+            "maximum_monitoring_score": 4.09599899475558,
+            "maximum_martingale": 6.976537143603522,
+            "final_martingale": 0.020699707457652275,
+            "first_alarm_window": null,
+            "alarm_detected": false,
+            "ece": 0.030941445380449295,
+            "nll": 0.28586095571517944,
+            "brier_score": 0.1384229063987732,
+            "accuracy": 90.67999720573425
+        },
+        {
+            "corruption": "contrast",
+            "severity": 2,
+            "mean_monitoring_score": 2.330697977182023,
+            "maximum_monitoring_score": 4.483904642349235,
+            "maximum_martingale": 92753.98741320196,
+            "final_martingale": 45671.771044752335,
+            "first_alarm_window": 3,
+            "alarm_detected": true,
+            "ece": 0.057867102324962616,
+            "nll": 0.46628260612487793,
+            "brier_score": 0.21631982922554016,
+            "accuracy": 85.50000190734863
+        },
+        {
+            "corruption": "contrast",
+            "severity": 3,
+            "mean_monitoring_score": 4.209751203224673,
+            "maximum_monitoring_score": 6.323318957763647,
+            "maximum_martingale": 1007957.5476186866,
+            "final_martingale": 390857.33511429915,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.09046643227338791,
+            "nll": 0.6744065284729004,
+            "brier_score": 0.3052639663219452,
+            "accuracy": 79.47999835014343
+        },
+        {
+            "corruption": "contrast",
+            "severity": 4,
+            "mean_monitoring_score": 7.854446041843588,
+            "maximum_monitoring_score": 10.999474137398312,
+            "maximum_martingale": 867828.3681700603,
+            "final_martingale": 168104.28423793928,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.16458098590373993,
+            "nll": 1.162019968032837,
+            "brier_score": 0.49212631583213806,
+            "accuracy": 67.0199990272522
+        },
+        {
+            "corruption": "contrast",
+            "severity": 5,
+            "mean_monitoring_score": 17.583954590677255,
+            "maximum_monitoring_score": 20.45887563009695,
+            "maximum_martingale": 8775475.005609324,
+            "final_martingale": 1102954.2512768777,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.39934810996055603,
+            "nll": 3.195678234100342,
+            "brier_score": 1.0128917694091797,
+            "accuracy": 30.660000443458557
+        },
+        {
+            "corruption": "fog",
+            "severity": 1,
+            "mean_monitoring_score": 0.83833757394757,
+            "maximum_monitoring_score": 3.495088917319617,
+            "maximum_martingale": 6.794299094758697,
+            "final_martingale": 0.007791834893782293,
+            "first_alarm_window": null,
+            "alarm_detected": false,
+            "ece": 0.027160445228219032,
+            "nll": 0.266193151473999,
+            "brier_score": 0.12896618247032166,
+            "accuracy": 91.20000004768372
+        },
+        {
+            "corruption": "fog",
+            "severity": 2,
+            "mean_monitoring_score": 1.226092876567388,
+            "maximum_monitoring_score": 3.6422505646477927,
+            "maximum_martingale": 11.126902110292463,
+            "final_martingale": 0.8498590841196733,
+            "first_alarm_window": null,
+            "alarm_detected": false,
+            "ece": 0.037939392030239105,
+            "nll": 0.33138567209243774,
+            "brier_score": 0.15997666120529175,
+            "accuracy": 89.5799994468689
+        },
+        {
+            "corruption": "fog",
+            "severity": 3,
+            "mean_monitoring_score": 2.01414949599297,
+            "maximum_monitoring_score": 4.34711810409541,
+            "maximum_martingale": 2057.7157102482765,
+            "final_martingale": 1571.1225766472267,
+            "first_alarm_window": 4,
+            "alarm_detected": true,
+            "ece": 0.056074537336826324,
+            "nll": 0.43590760231018066,
+            "brier_score": 0.20585869252681732,
+            "accuracy": 86.19999885559082
+        },
+        {
+            "corruption": "fog",
+            "severity": 4,
+            "mean_monitoring_score": 3.5260913959497167,
+            "maximum_monitoring_score": 5.8914860993467295,
+            "maximum_martingale": 100810.67034252775,
+            "final_martingale": 68038.61333358042,
+            "first_alarm_window": 3,
+            "alarm_detected": true,
+            "ece": 0.08255922049283981,
+            "nll": 0.6171128749847412,
+            "brier_score": 0.28096362948417664,
+            "accuracy": 81.31999969482422
+        },
+        {
+            "corruption": "fog",
+            "severity": 5,
+            "mean_monitoring_score": 8.321035717448002,
+            "maximum_monitoring_score": 12.084610322695944,
+            "maximum_martingale": 605013.1013571402,
+            "final_martingale": 35627.618658611966,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.24213197827339172,
+            "nll": 1.6407886743545532,
+            "brier_score": 0.6322280168533325,
+            "accuracy": 58.799999952316284
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 1,
+            "mean_monitoring_score": 6.038200210163325,
+            "maximum_monitoring_score": 9.00261022316166,
+            "maximum_martingale": 194422.63973944055,
+            "final_martingale": 194422.63973944055,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.12487893551588058,
+            "nll": 0.9488083124160767,
+            "brier_score": 0.39485931396484375,
+            "accuracy": 73.60000014305115
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 2,
+            "mean_monitoring_score": 9.810960925254468,
+            "maximum_monitoring_score": 12.419558665325866,
+            "maximum_martingale": 607964.0383371434,
+            "final_martingale": 607964.0383371434,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.24545732140541077,
+            "nll": 1.7497154474258423,
+            "brier_score": 0.6536529660224915,
+            "accuracy": 56.040000915527344
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 3,
+            "mean_monitoring_score": 11.995395233176259,
+            "maximum_monitoring_score": 14.449021575638515,
+            "maximum_martingale": 783917031.0580786,
+            "final_martingale": 783917031.0580786,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.37159863114356995,
+            "nll": 2.728327989578247,
+            "brier_score": 0.9137685298919678,
+            "accuracy": 40.939998626708984
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 4,
+            "mean_monitoring_score": 12.928896022834998,
+            "maximum_monitoring_score": 14.973696731637425,
+            "maximum_martingale": 2068679.663688109,
+            "final_martingale": 501717.59246024943,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.42389363050460815,
+            "nll": 3.1375741958618164,
+            "brier_score": 1.010061264038086,
+            "accuracy": 35.64000129699707
+        },
+        {
+            "corruption": "gaussian_noise",
+            "severity": 5,
+            "mean_monitoring_score": 14.48947331119396,
+            "maximum_monitoring_score": 16.50663020010687,
+            "maximum_martingale": 1843631.0024920003,
+            "final_martingale": 1704597.4924869286,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.4729633033275604,
+            "nll": 3.587618350982666,
+            "brier_score": 1.0998769998550415,
+            "accuracy": 30.27999997138977
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 1,
+            "mean_monitoring_score": 3.0612579429300593,
+            "maximum_monitoring_score": 5.32954318376628,
+            "maximum_martingale": 1720596.4680137984,
+            "final_martingale": 1720596.4680137984,
+            "first_alarm_window": 3,
+            "alarm_detected": true,
+            "ece": 0.059529732912778854,
+            "nll": 0.5051628351211548,
+            "brier_score": 0.23419199883937836,
+            "accuracy": 84.24000144004822
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 2,
+            "mean_monitoring_score": 5.997323584786212,
+            "maximum_monitoring_score": 7.9188044915362426,
+            "maximum_martingale": 209162.53695537563,
+            "final_martingale": 78980.87485813208,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.11470755189657211,
+            "nll": 0.8884596824645996,
+            "brier_score": 0.3764638304710388,
+            "accuracy": 74.65999722480774
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 3,
+            "mean_monitoring_score": 8.25070880009379,
+            "maximum_monitoring_score": 11.340217149739205,
+            "maximum_martingale": 137635.91914658932,
+            "final_martingale": 47629.88198445675,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.17104572057724,
+            "nll": 1.2947574853897095,
+            "brier_score": 0.5144743919372559,
+            "accuracy": 65.97999930381775
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 4,
+            "mean_monitoring_score": 8.219895679966033,
+            "maximum_monitoring_score": 10.39160868259633,
+            "maximum_martingale": 6587.087530507865,
+            "final_martingale": 1297.8274634170275,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.162924662232399,
+            "nll": 1.2487590312957764,
+            "brier_score": 0.49907562136650085,
+            "accuracy": 66.78000092506409
+        },
+        {
+            "corruption": "motion_blur",
+            "severity": 5,
+            "mean_monitoring_score": 10.486895279241335,
+            "maximum_monitoring_score": 13.667276227919352,
+            "maximum_martingale": 4597055.305314741,
+            "final_martingale": 4597055.305314741,
+            "first_alarm_window": 2,
+            "alarm_detected": true,
+            "ece": 0.22137656807899475,
+            "nll": 1.6214756965637207,
+            "brier_score": 0.6251870393753052,
+            "accuracy": 57.67999887466431
+        }
+    ],
+    "methodological_notes": [
+        "Monitoring and calibration metrics use identical sample indices.",
+        "Monitoring scores and alarms were produced without labels.",
+        "Calibration metrics use labels only for offline evaluation.",
+        "Correlation does not establish causation.",
+        "Pooled correlations may be influenced by corruption type and severity.",
+        "Per-corruption severity correlations use only five observations each.",
+        "No independent-sample confidence intervals or significance claims are made."
+    ]
+}
